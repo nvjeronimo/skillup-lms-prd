@@ -20,6 +20,25 @@ Since v3.3 (24 Jul 2026) the entries are dated; v3.4 marks the entries of 4 to 1
 
 Version bump for the entries of 4 to 16 Nov 2026 below, which were missing from this changelog until 16 Nov. A documentation release: the DS itself has had no v3.x release since v3.3; its components are versioned one by one since 8 Oct 2026 (`03-design-system/component-versions.md`).
 
+## 2026-12-02 · Studio's Advanced tile: discovery of its eleven entries
+
+New: [`studio-advanced-components.md`](studio-advanced-components.md). Discovery only: nothing designed, nothing
+decided.
+
+- **A course in our Studio shows Advanced** under *Add New Component*, with eleven entries: AI Aptitude Test
+  Generator, AI Document Import, AI Practice Questions, AI Problem Factory, Annotation, LTI, Poll, Role-Play
+  Activity, Scorm module, Staff Graded Assignment, Survey. The note of 20 Aug that *this instance has no Advanced
+  dropdown* probably described a course with an empty Advanced Module List (TO CONFIRM).
+- **Already covered:** Scorm module (Activity · SCORM) and LTI (Lab · third-party platforms).
+  `studio-authoring-parity.md` §5 updated for LTI.
+- **Read from source:** Poll and Survey (`xblock-poll`: complete on vote, not graded, results optional) and Staff
+  Graded Assignment (`edx_sga`: file upload, graded by staff, score can be hidden). None has screens yet.
+- **Annotation:** an old core block that Open edX no longer maintains. Recommendation: not used.
+- **Five entries are not public** (the four AI ones and Role-Play Activity): what they do is TO CONFIRM.
+  `topic-types-inventory.md` notes that a Role-Play Activity entry now exists; Role Play stays *blocked* until
+  we know what it does.
+- **Proposed order:** Survey and Poll; Staff Graded Assignment; the custom entries once identified.
+
 ## 2026-11-25 · Lab · Third-party platforms Ready for Dev
 
 Nelson approved the third-party lab screens. ICP: the page moved under Ready for Dev as *Phase 1 · Lab · Third-party platforms - Ready for Dev* ([6789-325](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=6789-325)), after SCORM, with the *Ready for dev - Approved* banner; the frame header reads *Phase 1 · Build target* and 30 screens. 30 cards (Google G1, G3, G4; Microsoft M1, M3, M4; in the page E1, E2; IBM I1, I2; each on desktop, tablet and mobile) went from In review to Ready for DEV, each with a Recent changes entry. The six Opened cards (G2, M2) moved to a *Not for now* section on the same page: SkillUp cannot tell whether the launch button was selected (Komal, 19 Oct). The designs are unchanged. The open questions became Figma comments on their cards: Q-lab-10 on E1, Q-lab-9 on I1, and the Google *Inline* test on G1, also added to the Hub. ICP Hub and `lab-third-party-platforms.md` follow.
