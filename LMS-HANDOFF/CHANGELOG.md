@@ -20,15 +20,15 @@ Since v3.3 (24 Jul 2026) the entries are dated; v3.4 marks the entries of 4 to 1
 
 Version bump for the entries of 4 to 16 Nov 2026 below, which were missing from this changelog until 16 Nov. A documentation release: the DS itself has had no v3.x release since v3.3; its components are versioned one by one since 8 Oct 2026 (`03-design-system/component-versions.md`).
 
-## 2026-12-02 · Studio has an Advanced tile: discovery of its eleven entries
+## 2026-12-02 · Studio's Advanced tile: discovery of its eleven entries
 
 New: [`studio-advanced-components.md`](studio-advanced-components.md). Discovery only: nothing designed, nothing
 decided.
 
-- **Our Studio now shows Advanced** under *Add New Component*, with eleven entries: AI Aptitude Test Generator, AI
-  Document Import, AI Practice Questions, AI Problem Factory, Annotation, LTI, Poll, Role-Play Activity, Scorm
-  module, Staff Graded Assignment, Survey. The note of 20 Aug that *this instance has no Advanced dropdown* is
-  out of date.
+- **A course in our Studio shows Advanced** under *Add New Component*, with eleven entries: AI Aptitude Test
+  Generator, AI Document Import, AI Practice Questions, AI Problem Factory, Annotation, LTI, Poll, Role-Play
+  Activity, Scorm module, Staff Graded Assignment, Survey. The note of 20 Aug that *this instance has no Advanced
+  dropdown* probably described a course with an empty Advanced Module List (TO CONFIRM).
 - **Already covered:** Scorm module (Activity · SCORM) and LTI (Lab · third-party platforms).
   `studio-authoring-parity.md` §5 updated for LTI.
 - **Read from source:** Poll and Survey (`xblock-poll`: complete on vote, not graded, results optional) and Staff

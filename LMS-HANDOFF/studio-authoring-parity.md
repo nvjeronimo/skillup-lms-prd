@@ -17,7 +17,7 @@ Text → Text · Announcement · Anonymous User ID · IFrame Tool · Raw HTML ·
 
 Legend: ✅ covered · 🟡 partial or a decision, not a build · ❌ missing · ⏭️ no learner surface
 
-> **2 Dec 2026:** our Studio now has an **Advanced** tile with eleven entries (Poll, Survey, Staff Graded
+> **2 Dec 2026:** a course in our Studio shows an **Advanced** tile with eleven entries (Poll, Survey, Staff Graded
 > Assignment, Annotation, LTI, Scorm module, Role-Play Activity and four AI entries). The list below is the grid
 > of 20 Aug. The Advanced entries are covered in [studio-advanced-components.md](studio-advanced-components.md).
 
@@ -108,7 +108,7 @@ Not part of free stacking, but a creator can pick them, so parity still applies.
 | Problem set (graded subsection) | ✅ the `Quiz ·` family |
 | SCORM / Activity | ✅ `LMS / Activity · SCORM Frame [Idle · Loading · Ready · Error]` |
 | Open Response | ✅ the `ORA ·` family |
-| LTI 1.3 Consumer | ✅ since 2 Dec 2026 it is in the Advanced list of our Studio; covered by the Lab · third-party platforms screens. See [studio-advanced-components.md](studio-advanced-components.md). |
+| LTI | ✅ an *LTI* entry is in the Advanced list shown on 2 Dec 2026 (block key TO CONFIRM); covered by the Lab · third-party platforms screens. See [studio-advanced-components.md](studio-advanced-components.md). |
 
 ---
 
