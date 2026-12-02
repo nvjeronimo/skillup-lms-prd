@@ -20,6 +20,15 @@ Since v3.3 (24 Jul 2026) the entries are dated; v3.4 marks the entries of 4 to 1
 
 Version bump for the entries of 4 to 16 Nov 2026 below, which were missing from this changelog until 16 Nov. A documentation release: the DS itself has had no v3.x release since v3.3; its components are versioned one by one since 8 Oct 2026 (`03-design-system/component-versions.md`).
 
+## 2026-12-02 · Poll and Survey: proposal screens in the ICP
+
+[`poll-survey.md`](poll-survey.md) §6. ICP › Topic Content Types Discovery › section 10, not Ready for Dev.
+
+- **Local component sets** from DS instances: Poll (9 states), Survey (7 desktop + 3 phone states).
+- **Screens:** Reading with the block in place, desktop / tablet / phone, two in SKO Dark.
+- **A third DS gap** found while drawing: `Option-Row` has no *Selected + Disabled* state (private results).
+- Hub: the Poll · Survey row links the spec and the Figma section.
+
 ## 2026-12-02 · Poll and Survey: spec before design
 
 New: [`poll-survey.md`](poll-survey.md), read from the `xblock-poll` code. Nothing drawn yet.
