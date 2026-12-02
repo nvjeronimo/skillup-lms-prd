@@ -20,6 +20,18 @@ Since v3.3 (24 Jul 2026) the entries are dated; v3.4 marks the entries of 4 to 1
 
 Version bump for the entries of 4 to 16 Nov 2026 below, which were missing from this changelog until 16 Nov. A documentation release: the DS itself has had no v3.x release since v3.3; its components are versioned one by one since 8 Oct 2026 (`03-design-system/component-versions.md`).
 
+## 2026-12-02 · Poll and Survey: spec before design
+
+New: [`poll-survey.md`](poll-survey.md), read from the `xblock-poll` code. Nothing drawn yet.
+
+- **Blocks inside a unit, not anchors:** a new `LMS / Lesson Block` kind each; the unit shows as Reading.
+- **Eight states** (unanswered, picked, public results, private results, more submissions, used up, images,
+  loading/error) on desktop, tablet and phone; on a phone the Survey grid becomes a list per question.
+- **Reuse:** Quiz Option Row, Button, the progress bar (never green), Inline Alert. **Gaps:** an image in an
+  option row; a grid for the Survey.
+- **Open:** Reading with Mark as Complete holding an unanswered poll; mobile app support (TO CONFIRM).
+- `studio-advanced-components.md`: "mobile ready" corrected (the Open edX table says Poll is not, in the app).
+
 ## 2026-12-02 · Studio's Advanced tile: discovery of its eleven entries
 
 New: [`studio-advanced-components.md`](studio-advanced-components.md). Discovery only: nothing designed, nothing
