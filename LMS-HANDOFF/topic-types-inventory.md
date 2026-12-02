@@ -46,7 +46,7 @@ Volume from the "Mode" column of the program syllabus (280 topics). Priority com
 | **Final Project** | **Structure** of one or more content types | 8 · 3% | Submission | 🆕 New — ORA2-backed |
 | ~~**Discussion Prompt**~~ | Discussion thread | 0 | — | ⛔ **Deprecated as a topic type (Jul 29, 2026)** — Discussion is course-level chrome + an optional footer, not a stacked type. See "Discussion" note below. |
 | **Programming Assignment** | In-browser notebook, auto-graded | 0 | — | 🔒 Blocked — no edX equivalent |
-| **Role Play** | AI conversation | 0 | — | 🔒 Blocked — no edX equivalent |
+| **Role Play** | AI conversation | 0 | — | 🔒 Blocked — no edX equivalent. *2 Dec 2026: a **Role-Play Activity** entry now exists in our Studio's Advanced list; behaviour TO CONFIRM ([studio-advanced-components.md](studio-advanced-components.md)).* |
 | **Dialogue** | AI conversation | 0 | — | 🔒 Blocked — no edX equivalent |
 
 **Reading + Video + VILT = 76% of all topics.** 8 types are in production content today; ~28 are being prepared for the new Studio (Benjamin) — a later phase.
