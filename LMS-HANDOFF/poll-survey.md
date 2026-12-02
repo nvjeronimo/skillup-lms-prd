@@ -79,18 +79,17 @@ Light and dark.
 [ICP › Topic Content Types Discovery › section 10 · Poll · Survey](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=8837-218206). Not Ready for Dev.
 
 - **Local component sets** in the ICP, built from DS instances: *Poll (local · proposal)* with 9 states (the 8 of §3,
-  with loading/error split into *Saving* and *Save error*), and *Survey (local · proposal)* with 7
-  desktop states and 3 phone states (stacked list of Option-Rows per question).
+  with loading/error split into *Saving* and *Save error*), and *Survey (local · proposal)* with 10
+  desktop states (more submissions, used up and saving added later the same day) and 3 phone states (stacked list of Option-Rows per question).
 - **Screens:** the Reading page with the block in place. Poll unanswered and results, Survey unanswered and results
   on desktop; Poll on tablet; Poll, Survey and Survey results on phone; one desktop and one phone in SKO Dark.
 - **DS gaps, drawn as local stand-ins**, waiting for Nelson's OK before anything goes into the DS:
   1. an image slot in `Option-Row`;
   2. `Option-Row` *Selected + Disabled*, for the chosen answer under private results (*Selected* stands in);
   3. a grid / matrix for the Survey on desktop and tablet.
-- **Not drawn yet for the Survey:** more submissions, used up, and saving (the Poll shows them; the Survey
-  works the same way).
 - **Stand-in limits:** the Survey grid cells are 120 wide with `sm` radios; the cell must be the click target
   (44 px minimum) when it goes into the DS. Gaps and paddings inside the stand-ins are unbound numbers.
+- **DS gaps sheet:** the three gaps side by side, in the same section (*DS gaps · 3 stand-ins to approve*).
 - **Proposals, not decisions:** *Thank you.* as an `Inline Alert` (Info); Mark as Complete kept as in today's Reading
   while the §2 question is open.
 
