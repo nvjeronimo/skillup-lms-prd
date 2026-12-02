@@ -28,6 +28,7 @@ Version bump for the entries of 4 to 16 Nov 2026 below, which were missing from 
 - **Screens:** Reading with the block in place, desktop / tablet / phone, two in SKO Dark.
 - **A third DS gap** found while drawing: `Option-Row` has no *Selected + Disabled* state (private results).
 - Hub: the Poll · Survey row links the spec and the Figma section.
+- **Poll with images on a phone:** the image sits above the label (Nelson's call), a new local state *With images · picked · phone*.
 
 ## 2026-12-02 · Poll and Survey: spec before design
 

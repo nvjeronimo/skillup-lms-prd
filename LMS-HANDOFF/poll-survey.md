@@ -85,8 +85,9 @@ Light and dark.
   on desktop; Poll on tablet; Poll, Survey and Survey results on phone; one desktop and one phone in SKO Dark.
 - **Poll with images:** Studio takes an optional image URL (and alt text) per Poll answer; the Survey takes it per
   question. Two more Poll states, *With images · picked* and *Results · public · with images* (image left of the
-  label and bar), and four screens: answer picked and results on desktop, tablet, phone. On a phone the 96 px
-  image leaves a narrow label column: image above the label is the alternative, not decided.
+  label and bar), and four screens: answer picked and results on desktop, tablet, phone. On a phone the image
+  sits above the label, full width of the option, with the radio and label below it (Nelson, 2 Dec 2026): a
+  third state, *With images · picked · phone*, used by the phone screen. Desktop and tablet keep the image left.
 - **DS gaps, drawn as local stand-ins**, waiting for Nelson's OK before anything goes into the DS:
   1. an image slot in `Option-Row`;
   2. `Option-Row` *Selected + Disabled*, for the chosen answer under private results (*Selected* stands in);
