@@ -79,7 +79,7 @@ One message gets all of it (Nelson sends it):
 
 ## 4 · Proposed order (Nelson decides)
 
-1. **Survey and Poll:** public, documented and mobile ready, with a real layout problem to solve (the matrix). One
+1. **Survey and Poll:** public and documented (mobile app: Survey yes, Poll no per the Open edX table, TO CONFIRM), with a real layout problem to solve (the matrix). Spec: [poll-survey.md](poll-survey.md). One
    DS family covers both: question, option row with an optional image, results bar, feedback, submitted state.
 2. **Staff Graded Assignment:** check it against the ORA screens and decide whether it gets its own states
    (upload, *awaiting grading*, graded with comment and annotated file, hidden score).
