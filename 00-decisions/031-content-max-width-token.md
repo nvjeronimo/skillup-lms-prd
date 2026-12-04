@@ -28,3 +28,9 @@ tablet (16:9 of 592); the content panels of the 1440 screens are 1112 wide, so t
 one width for both.
 
 **Note (4 Dec 2026)** — The DS collection is now named `2. Responsive 📐` (checked in the DS file); `3. Responsive 📐` above is its earlier name. The token names are unchanged.
+
+**Amended 4 Dec 2026 (Nelson) — SCORM is an exception.** A SCORM package keeps the full width of the content panel,
+as the video player does: the course author sets the package's layout, and a 1200 cap would squeeze it. The rest of the
+topic around it (title, tabs, notes, footer) still stops at `Container/content-max-width`. On phones the video player
+is 16:9 of the panel: 343×193 at a 375 screen. The ICP player screens are being brought to the rule (content column
+bound to the token, content-padding bound, phone video 343×193).
