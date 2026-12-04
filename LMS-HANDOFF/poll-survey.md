@@ -74,12 +74,12 @@ Light and dark.
 - **The Reading + poll completion question** in §2.
 - **Which courses use them:** none known yet (see the open question in the Hub).
 
-## 6 · Figma (proposal, 2 Dec 2026)
+## 6 · Figma (proposal, 2 Dec 2026; parts rebuilt 4 Dec)
 
 [ICP › Topic Content Types Discovery › section 10 · Poll · Survey](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=8837-218206). Not Ready for Dev.
 
-- **Local component sets** in the ICP, built from DS instances: *Poll (local · proposal)* with 9 states (the 8 of §3,
-  with loading/error split into *Saving* and *Save error*), and *Survey (local · proposal)* with 10
+- **Local component sets** in the ICP, built from DS instances: *Poll (local · proposal)* with 12 states (the 8 of §3,
+  with loading/error split into *Saving* and *Save error*, plus the image states below), and *Survey (local · proposal)* with 10
   desktop states (more submissions, used up and saving added later the same day) and 3 phone states (stacked list of Option-Rows per question).
 - **Screens:** the Reading page with the block in place. Poll unanswered and results, Survey unanswered and results
   on desktop; Poll on tablet; Poll, Survey and Survey results on phone; one desktop and one phone in SKO Dark.
@@ -88,10 +88,19 @@ Light and dark.
   label and bar), and four screens: answer picked and results on desktop, tablet, phone. On a phone the image
   sits above the label, full width of the option, with the radio and label below it (Nelson, 2 Dec 2026): a
   third state, *With images · picked · phone*, used by the phone screen. Desktop and tablet keep the image left.
-- **DS gaps, drawn as local stand-ins**, waiting for Nelson's OK before anything goes into the DS:
+- **DS gaps, built as local stand-ins**, waiting for Nelson's OK before anything goes into the DS:
   1. an image slot in `Option-Row`;
   2. `Option-Row` *Selected + Disabled*, for the chosen answer under private results (*Selected* stands in);
-  3. a grid / matrix for the Survey on desktop and tablet.
+  3. a grid / matrix for the Survey on desktop and tablet. The DS `Table` has no radio cell.
+- **Local parts (4 Dec 2026):** no detached copies or hand-drawn parts; anything the DS lacks is built atom →
+  molecule → set from DS instances, and every use in the sets is an instance:
+  - *Option row + image* (`8931:26177`): Layout Row / Card × State Default / Selected, DS `Checkbox` (Radio) inside,
+    label as a text property, image as a fill override. Gap 1.
+  - *Survey grid cell* (`8931:26339`): Kind Header / Answer / Result / Result · picked, DS `Checkbox` inside. Gap 3, atom.
+  - *Survey grid row* (`8931:26503`): Type Header / Question / Question · image, three cell instances. Gap 3, molecule.
+  - *Poll result row* (`8931:27181`): Image False / True; option, share, DS `Progress bar`, and a *Your answer*
+    switch that shows a DS `Badge` (Soft, sm, Brand). *Your answer* was plain text before 4 Dec.
+  The four sit under the DS gaps sheet in section 10.
 - **Stand-in limits:** the Survey grid cells are 120 wide with `sm` radios; the cell must be the click target
   (44 px minimum) when it goes into the DS. Gaps and paddings inside the stand-ins are unbound numbers.
 - **DS gaps sheet:** the three gaps side by side, in the same section (*DS gaps · 3 stand-ins to approve*).
