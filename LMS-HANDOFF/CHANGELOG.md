@@ -20,6 +20,15 @@ Since v3.3 (24 Jul 2026) the entries are dated; v3.4 marks the entries of 4 to 1
 
 Version bump for the entries of 4 to 16 Nov 2026 below, which were missing from this changelog until 16 Nov. A documentation release: the DS itself has had no v3.x release since v3.3; its components are versioned one by one since 8 Oct 2026 (`03-design-system/component-versions.md`).
 
+## 2026-12-04 · Decision 031 amended: SCORM keeps the full panel width
+
+- A SCORM package is the exception to the 1200 content column: it keeps the full panel width, as the video player;
+  the rest of the topic still stops at `Container/content-max-width` (Nelson).
+- Phone video player: 16:9, 343×193 at a 375 screen.
+- Video tabs, transcript rows and Feedback: not capped in the ICP (their own 24 padding); dev caps them at 1200 per
+  decision 031. The two sidebar-collapsed desktop screens stay uncapped.
+- ICP Hub: Design standards and decision 031 updated.
+
 ## 2026-12-04 · Poll and Survey: local parts rebuilt from DS instances
 
 [`poll-survey.md`](poll-survey.md) §6. ICP section 10, not Ready for Dev.

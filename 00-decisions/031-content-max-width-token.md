@@ -28,3 +28,15 @@ tablet (16:9 of 592); the content panels of the 1440 screens are 1112 wide, so t
 one width for both.
 
 **Note (4 Dec 2026)** — The DS collection is now named `2. Responsive 📐` (checked in the DS file); `3. Responsive 📐` above is its earlier name. The token names are unchanged.
+
+**Amended 4 Dec 2026 (Nelson) — SCORM is an exception.** A SCORM package keeps the full width of the content panel,
+as the video player does: the course author sets the package's layout, and a 1200 cap would squeeze it. The rest of the
+topic around it (title, tabs, notes, footer) still stops at `Container/content-max-width`. On phones the video player
+is 16:9 of the panel: 343×193 at a 375 screen. The ICP player screens are being brought to the rule (content column
+bound to the token, phone video 343×193); `Container/content-padding` was already bound and does not change.
+
+**Video tabs and transcript in the ICP (4 Dec 2026, Nelson).** The Horizontal tabs, the transcript rows and Feedback
+carry their own 24 internal padding, so the token alone cannot cap them in Figma; they are left uncapped there. Dev
+follows this decision: tabs and transcript stop at the 1200 measure, with the padding outside it. The topic header and
+controls are bound to `Container/content-max-width` on the Video, Overlay and Completion screens. The two
+sidebar-collapsed desktop screens (panel about 1300) are not capped, so their header stays aligned with the tabs.
