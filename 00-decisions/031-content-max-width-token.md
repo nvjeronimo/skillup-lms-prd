@@ -26,3 +26,5 @@ tablet (16:9 of 592); the content panels of the 1440 screens are 1112 wide, so t
 
 **Alternatives rejected** — 800 (a reading measure of ~85 characters): narrower than the platform pages, Nelson chose
 one width for both.
+
+**Note (4 Dec 2026)** — The DS collection is now named `2. Responsive 📐` (checked in the DS file); `3. Responsive 📐` above is its earlier name. The token names are unchanged.

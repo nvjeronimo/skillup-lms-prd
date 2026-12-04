@@ -57,3 +57,5 @@ own tokens). Production: map the same eight roles to the platform's CSS variable
 **Alternatives rejected** — Controls at 8 (would change every button); radius by size buckets (a 40 px tile and a
 40 px button are different things); keeping `rounded-lg` and only changing its value (8 is a card in one place and a
 control in another, so no single value fixes both).
+
+**Note (4 Dec 2026)** — The DS collection is now named `2. Responsive 📐` (checked in the DS file); `3. Responsive 📐` above is its earlier name. The token names are unchanged.
