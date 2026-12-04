@@ -25,6 +25,8 @@ Version bump for the entries of 4 to 16 Nov 2026 below, which were missing from 
 - A SCORM package is the exception to the 1200 content column: it keeps the full panel width, as the video player;
   the rest of the topic still stops at `Container/content-max-width` (Nelson).
 - Phone video player: 16:9, 343×193 at a 375 screen.
+- Video tabs, transcript rows and Feedback: not capped in the ICP (their own 24 padding); dev caps them at 1200 per
+  decision 031. The two sidebar-collapsed desktop screens stay uncapped.
 - ICP Hub: Design standards and decision 031 updated.
 
 ## 2026-12-04 · Poll and Survey: local parts rebuilt from DS instances
