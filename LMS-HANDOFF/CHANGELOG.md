@@ -20,6 +20,15 @@ Since v3.3 (24 Jul 2026) the entries are dated; v3.4 marks the entries of 4 to 1
 
 Version bump for the entries of 4 to 16 Nov 2026 below, which were missing from this changelog until 16 Nov. A documentation release: the DS itself has had no v3.x release since v3.3; its components are versioned one by one since 8 Oct 2026 (`03-design-system/component-versions.md`).
 
+## 2026-12-04 · Poll and Survey: local parts rebuilt from DS instances
+
+[`poll-survey.md`](poll-survey.md) §6. ICP section 10, not Ready for Dev.
+
+- The detached and hand-drawn parts are now four local components built from DS instances: *Option row + image*,
+  *Survey grid cell*, *Survey grid row*, *Poll result row*. Every use in the Poll and Survey sets is an instance.
+- *Your answer* in Poll results is now a DS `Badge` (Soft, sm, Brand), was plain text.
+- The three DS gaps stand; the DS gaps sheet texts for gaps 1 and 3 describe the new parts.
+
 ## 2026-12-02 · Poll and Survey: proposal screens in the ICP
 
 [`poll-survey.md`](poll-survey.md) §6. ICP › Topic Content Types Discovery › section 10, not Ready for Dev.
