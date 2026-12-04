@@ -40,3 +40,5 @@ bar was removed in 274). Saved choices of Sea or of the old Studio switch move t
 
 **Alternatives rejected** — Sea (decision 027): Nelson preferred Studio. A separate "Studio look" switch beside the skins:
 merged into the skin picker so there is one choice.
+
+**Note (4 Dec 2026)** — The DS collection is now named `2. Responsive 📐` (checked in the DS file); `3. Responsive 📐` above is its earlier name. The token names are unchanged.

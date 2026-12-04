@@ -27,3 +27,5 @@ documented in the `Container tokens` block of the Foundations · Spacing, radius
 
 **Alternatives rejected** — Binding `Spacing/3xl` directly (works, but nothing says it is the content padding, and a
 later change to the scale would move it silently); a fixed 24 everywhere (too wide on a 375 phone).
+
+**Note (4 Dec 2026)** — The DS collection is now named `2. Responsive 📐` (checked in the DS file); `3. Responsive 📐` above is its earlier name. The token names are unchanged.

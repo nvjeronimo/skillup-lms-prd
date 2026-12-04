@@ -55,6 +55,8 @@ has to reach this file too.
 | `3. Responsive 📐` | Desktop · Tablet · Mobile | 79 | `Type` 34, `Radius` 22, `Spacing` 17, `Container` 5 |
 | `2. Skins 🎨` | SKO · Gold · Violet · Sky · Red · Ink | 12 | `Brand-Skins` 12 |
 
+> **Note (4 Dec 2026):** the DS collection `3. Responsive 📐` is now named `2. Responsive 📐`. The table shows the collections at the time of this audit.
+
 ### Four problems, in the order they will hurt
 
 **1 · The mode axis is a product of two axes, so it multiplies.**

@@ -48,6 +48,8 @@ e só a família: tamanhos, pesos e line-heights não são marca e ficam no `3. 
 
 ## `3. Responsive 📐`
 
+> **Note (4 Dec 2026):** this collection is now named `2. Responsive 📐` in the DS. The rest of this guide describes the collections as they were when it was written.
+
 Spacing + Radius + Typography + Container, all sharing one Desktop/Tablet/Mobile mode axis.
 Set a frame's explicit mode for THIS collection to preview/lock a breakpoint.
 Os valores alias `_Primitives/Numeric` ou `_Primitives/Type` — excepto `Type/family/*`, que alias
