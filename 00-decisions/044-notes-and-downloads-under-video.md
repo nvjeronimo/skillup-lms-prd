@@ -1,0 +1,41 @@
+---
+id: 044
+title: Under the video, Transcript / Notes / Downloads stay, with a count on Notes and Downloads
+date: 2026-12-03
+status: accepted
+audience: [designer, dev]
+track: ICP
+phase: 1
+---
+**Decision** — Under the video, the section stays as Sam built it on the learning-demo: three tabs, **Transcript /
+Notes / Downloads**, with a count on the last two (for example *Downloads 2*). Mirror that in Figma first, then in
+the prototype. *Unable to load downloads* on the learning-demo is a dev defect, not a design to copy.
+
+**Why**
+- Nelson, 3 Dec 2026, after a design QA of Sam's learning-demo (the Open edX learning MFE on the dev environment).
+  The three tabs, with a count on Notes and Downloads, are the presentation to keep.
+- The work starts on a DRAFT page so no approved screen changes while it is mirrored.
+
+**Source** — Nelson, 3 Dec 2026, design QA of the learning-demo.
+
+**edX basis** — The learning MFE already shows Transcript, Notes and Downloads under the video. This copies that
+presentation. It adds no content type. The load error is a defect in that build, not a state to design.
+
+**Design** — *LMS ICP Phase 1*, Video page. Ready for Dev reference
+[`3982:65093`](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=3982-65093), which already
+shows Notes and Downloads with a count. Work started as a DRAFT page (*DRAFT 2026-12-03 Notes + Downloads (Sam)*).
+No approved screen was changed. The prototype is unchanged.
+
+**Dev impact** — Video topic, the block under the player: three tabs, Transcript / Notes / Downloads; Notes and
+Downloads show a count. Do not design or build an *Unable to load downloads* state from the learning-demo. Reading
+keeps no Downloads tab (17 Sep 2026): this is the video topic only.
+
+**Not decided here**
+- What each tab shows when it is empty or fails to load.
+- Whether Downloads keeps *Download all resources*. Decision 039 is the certificate page only. Reading has no
+  Downloads tab.
+- Decision 035, and the prototype's Open edX-only scope, hide the Notes and Downloads tabs (they were custom rows
+  of the Open edX fit audit). This record does not amend 035.
+
+**Alternatives rejected** — Treating *Unable to load downloads* as a design: rejected, it is a dev defect. Editing
+the approved Ready for Dev screens in place: rejected; the mirror starts on a DRAFT page.

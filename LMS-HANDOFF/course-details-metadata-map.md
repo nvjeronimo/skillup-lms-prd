@@ -663,6 +663,12 @@ it collapses twelve ICP types into five and the authors are already writing the 
 compensate. Deriving the badge without deciding what happens to those prefixes gives every row its type twice
 — the duplication the verb ruling had just removed.
 
+**Answered for the design, 3 Dec 2026 (Nelson, [decision 045](../00-decisions/045-no-content-type-prefixes-in-topic-titles.md)).**
+Topic titles do not show a content-type prefix (*Reading:*, *Video:*, *Hands-on Lab:*, *Practice Quiz:*,
+*Graded Quiz:*, *Final Project:*, *(1 Question)*). The type is the type badge and its icon only. Still open, for
+Sam: whether those prefixes are written into the titles in Studio or added when the outline builds them.
+Deriving the topic type is not decided here.
+
 **Reversed 21 Aug — v12 carries the annotations too.** The rationale above was wrong, and worth saying why:
 **Dev Mode annotations do not render in Design mode.** The clean view was never something a second, unannotated
 copy had to buy — you get it by not being in Dev Mode. Once the technical pages moved into their own section,
@@ -946,6 +952,10 @@ A derived badge can say **Reading / Video / Quiz / Interactive / Peer-graded** h
 Introduction"* and — the telling one — **"Video: Podcast: Job Roles, Career Path and Growth"**. They are
 writing the type into the title because the platform has nowhere else to put it. Any decision to derive the
 badge has to say what happens to those prefixes, or every row will state its type twice.
+
+**Answered for the design, 3 Dec 2026 (Nelson, [decision 045](../00-decisions/045-no-content-type-prefixes-in-topic-titles.md)).**
+Those prefixes are not shown in topic titles; the type is only the badge. Still open, for Sam: whether they sit
+in the Studio titles (`display_name`) or are added when the outline is built.
 
 **2. Bookmarks is real.** `GET /api/bookmarks/v1/bookmarks/?course_id=…` → **200**, paginated
 (`count`, `num_pages`, `current_page`, `next`, `previous`), zero rows for this user. The *Bookmarks* item in
@@ -2084,7 +2094,7 @@ cites *open question 1* and *5*). Each keeps *why it is open · what closes it �
 | 3 | Can the outline name the prerequisite? | **Vendor** | dev handoff | the Prerequisite lock tooltip | 18.3 |
 | 4 | Dates: the tab, the sidebar card, or both? — *design proposes both* | Product | dev handoff | whether the Dates tab ships | 14.2b, 22 |
 | 5 | Mentoring on the forum (Route A) or our own service (Route B)? | Product · Engineering | **course start** — divided discussions must be set before it | the private 1:1 channel | 14.3, 21 |
-| 6 | Derive the topic type, and what happens to the title prefixes? | Product · Content | dev handoff | the type badge on every topic row | 12.5 |
+| 6 | Derive the topic type, and what happens to the title prefixes? **Title prefixes: answered for the design, 3 Dec 2026** ([decision 045](../00-decisions/045-no-content-type-prefixes-in-topic-titles.md)) — not shown; the badge carries the type. Still open (Sam): whether the prefixes are in the Studio titles or added when the outline is built. Deriving the type is unchanged. | Product · Content (Sam, for where the prefixes come from) | dev handoff | the type badge on every topic row | 12.5 |
 | 7 | Is course-discovery deployed for SkillUp (`level_type`, `CourseRun.staff`)? | Vendor | dev handoff | level chip, Course team card | 18, 20 |
 | 8 | Will weekly goals be switched on (flag, reminder command, email channel)? | Vendor · Product | course start | Weekly goal card, reminders, celebration | 17.1 |
 | 9 | Can the platform return days active per week, per course — one rule for web and mobile? | Vendor | course start | week strip, *Last week* | 17.2, 17.6 |
@@ -2097,6 +2107,10 @@ cites *open question 1* and *5*). Each keeps *why it is open · what closes it �
 **Changed from August:** 1 now includes the learner → mentor assignment; 3 is no longer about dates (self-paced has
 none) but about getting `prereq_section_name` onto the outline; 4 is no longer "two rows look broken" — with the
 Personalised Learning Schedule the tab fills itself, and design proposes keeping both.
+
+**3 Dec 2026:** the title-prefix half of question 6 is answered for the design
+([decision 045](../00-decisions/045-no-content-type-prefixes-in-topic-titles.md)). What remains is where the
+prefixes come from (Sam) and whether the topic type is derived.
 
 **By owner.** Vendor: 3, 7, 9, 10, plus 8 with product — the agenda for Nilesh / Rashid. Product: 1, 4, 5, 11, 12,
 13, 14, plus 8. Content: 2, and 6 with product. **Settle first:** 5 and 1, which have to be decided before the
