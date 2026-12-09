@@ -1,6 +1,6 @@
 # Decision Records — Index
 
-42 Architecture / Design Decision Records for the SkillUp LMS. One file per decision.
+47 Architecture / Design Decision Records for the SkillUp LMS. One file per decision.
 
 ## ADR format
 
@@ -57,10 +57,14 @@ Each record carries frontmatter (`id`, `title`, `date`, `status`, `audience`, `t
 | 041 | YouTube videos play in YouTube's official embed only; back from YouTube, the alert asks to mark the video complete | LMS | 1 | accepted | designer, dev, stakeholder | [041](041-youtube-official-embed-only.md) |
 | 042 | A course of one module and one topic opens in the ICP without our sidebar, whatever the topic type (SCORM: the canonical course-package flow replaces D1) | ICP | 1 | accepted | designer, dev, stakeholder | [042](042-single-topic-course-no-sidebar.md) |
 | 043 | The Course type label shows COURSE / PROGRAM in capitals, the one exception to badges in sentence case | LMS | 1 | accepted | designer, dev | [043](043-course-type-label-in-capitals.md) |
+| 044 | Under the video, Transcript / Notes / Downloads stay, with a count on Notes and Downloads | ICP | 1 | accepted | designer, dev | [044](044-notes-and-downloads-under-video.md) |
+| 045 | Topic titles show no content-type prefix; the type is only the badge and its icon | ICP | 1 | accepted | designer, dev, stakeholder | [045](045-no-content-type-prefixes-in-topic-titles.md) |
+| 046 | Video player subtitles — a subtitle atom, the player showing one, and a demonstration screen (planned) | ICP | 1 | accepted | designer, dev | [046](046-video-player-subtitles.md) |
+| 047 | Below 767 px the player footer is icon-only Previous, the counter, and Next with its text | ICP | 1 | accepted | designer, dev | [047](047-player-mobile-footer-previous-next.md) |
 
 ## Filter by track
 
-- **ICP** (immersive & content types): 001, 002, 004, 006, 008, 009, 011, 019, 020, 021, 022, 023, 037, 038, 042
+- **ICP** (immersive & content types): 001, 002, 004, 006, 008, 009, 011, 019, 020, 021, 022, 023, 037, 038, 042, 044, 045, 046, 047
 - **LMS** (platform pages): 005, 007, 010, 025 *(more to come as the Platform Pages track develops)*, 029, 034, 035, 036, 039, 040, 041, 043
 - **Foundations** (design system): 003, 012, 013, 014, 015, 016, 017, 018, 024, 026, 027, 028, 032, 033
 
