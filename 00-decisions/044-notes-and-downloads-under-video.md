@@ -24,7 +24,12 @@ presentation. It adds no content type. The load error is a defect in that build,
 **Design** — *LMS ICP Phase 1*, Video page. Ready for Dev reference
 [`3982:65093`](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=3982-65093), which already
 shows Notes and Downloads with a count. Work started as a DRAFT page (*DRAFT 2026-12-03 Notes + Downloads (Sam)*).
-No approved screen was changed. The prototype is unchanged.
+No approved screen was changed.
+
+**Prototype** (10 Dec 2026, PR [508](https://github.com/nvjeronimo/skillup-lms-prototype/pull/508), draft) — A
+video topic shows Transcript / Notes (n) / Downloads (n) in both scopes, the default Open edX scope included. On a
+phone (under 768 px) the row is tighter so the Downloads count is not cut at 375 px. YouTube and the other topic
+types are unchanged.
 
 **Dev impact** — Video topic, the block under the player: three tabs, Transcript / Notes / Downloads; Notes and
 Downloads show a count. Do not design or build an *Unable to load downloads* state from the learning-demo. Reading
@@ -34,8 +39,11 @@ keeps no Downloads tab (17 Sep 2026): this is the video topic only.
 - What each tab shows when it is empty or fails to load.
 - Whether Downloads keeps *Download all resources*. Decision 039 is the certificate page only. Reading has no
   Downloads tab.
-- Decision 035, and the prototype's Open edX-only scope, hide the Notes and Downloads tabs (they were custom rows
-  of the Open edX fit audit). This record does not amend 035.
+
+**Amends 035, video topic only** (Nelson, 10 Dec 2026) — Decision 035 and the prototype's Open edX scope hid the
+Notes and Downloads tabs (they were custom rows of the Open edX fit audit). For the video topic they now show in
+the Open edX scope too, because the Open edX learning app shows them under the video. Every other topic type
+keeps 035 as it was.
 
 **Alternatives rejected** — Treating *Unable to load downloads* as a design: rejected, it is a dev defect. Editing
 the approved Ready for Dev screens in place: rejected; the mirror starts on a DRAFT page.
