@@ -22,7 +22,7 @@ the prototype. *Unable to load downloads* on the learning-demo is a dev defect, 
 presentation. It adds no content type. The load error is a defect in that build, not a state to design.
 
 **Design** — *LMS ICP Phase 1*, Video page. Ready for Dev reference
-[`3982:65093`](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=3982-65093), which already
+[`9187:851`](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9187-851), which already
 shows Notes and Downloads with a count. Work started as a DRAFT page (*DRAFT 2026-12-03 Notes + Downloads (Sam)*).
 No approved screen was changed.
 
@@ -55,3 +55,12 @@ empty-state copy, because it left the Notes tab a dead end in the default scope.
 
 **Alternatives rejected** — Treating *Unable to load downloads* as a design: rejected, it is a dev defect. Editing
 the approved Ready for Dev screens in place: rejected; the mirror starts on a DRAFT page.
+
+**Amended 10 Dec 2026: the Figma screens are promoted** (Nelson) — The DRAFT page *DRAFT 2026-12-03 Notes + Downloads (Sam)*
+moved to the Video Lessons Ready for Dev page (Light). Notes with content replaces the approved desktop screen (Card 2);
+its hint reads *Create notes from the Transcript tab — select a line, then click Add Note.* on every Notes screen, Light
+and Dark. Row 9 holds the edge cases: Notes empty (no cards, no Notes count, only the hint under the tabs), Downloads
+empty and Downloads error, each with its note. The search field and the tag filter are not in the ICP. Prototype:
+[PR 525](https://github.com/nvjeronimo/skillup-lms-prototype/pull/525) and
+[PR 526](https://github.com/nvjeronimo/skillup-lms-prototype/pull/526), merged. The open questions on that DRAFT page
+(the tab container, *Download all resources*, the count in the error state) are not answered by this promotion.

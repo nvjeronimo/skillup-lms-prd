@@ -24,7 +24,7 @@ the video. The design is **planned, not yet designed**. No approved screen chang
 player. It does not change what Studio stores. The caption controls are not designed yet.
 
 **Design** — First a DRAFT page in Figma, *LMS ICP Phase 1*, Video page. Ready for Dev reference
-[`3982:65093`](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=3982-65093). Then a
+[`9187:851`](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9187-851). Then a
 draft pull request in the prototype. No approved screen is touched.
 
 **Dev impact** — None until the draft exists. When it does: a subtitle atom, the video player component with a
@@ -36,3 +36,10 @@ toggle, and how it behaves on tablet, mobile and the docked video.
 
 **Alternatives rejected** — Drawing the subtitle onto the approved Video screens: rejected; a DRAFT page first,
 then a draft pull request.
+
+**Amended 10 Dec 2026: designed and promoted** (Nelson) — The DRAFT page *DRAFT 2026-12-10 · Video subtitles (046)*
+moved to the Video Lessons Ready for Dev page (Light), Row 11: the topic page with a subtitle on screen on desktop 1440,
+tablet 960, mobile 375 and the docked player, the player with CC off, CC on and the CC menu open (the menu is a
+proposal, not in the prototype), and the annotation of defaults and open questions. The components
+`LMS/ICP/Player/Subtitle` and `LMS/ICP/Player/Subtitle-Menu` are still local to the ICP file and are to move to the SKO
+DS. The Dark board does not have these screens yet.
