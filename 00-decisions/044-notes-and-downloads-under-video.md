@@ -26,7 +26,7 @@ presentation. It adds no content type. The load error is a defect in that build,
 shows Notes and Downloads with a count. Work started as a DRAFT page (*DRAFT 2026-12-03 Notes + Downloads (Sam)*).
 No approved screen was changed.
 
-**Prototype** (10 Dec 2026, PR [508](https://github.com/nvjeronimo/skillup-lms-prototype/pull/508), draft) — A
+**Prototype** (10 Dec 2026, PR [508](https://github.com/nvjeronimo/skillup-lms-prototype/pull/508), merged) — A
 video topic shows Transcript / Notes (n) / Downloads (n) in both scopes, the default Open edX scope included. On a
 phone (under 768 px) the row is tighter so the Downloads count is not cut at 375 px. YouTube and the other topic
 types are unchanged.
