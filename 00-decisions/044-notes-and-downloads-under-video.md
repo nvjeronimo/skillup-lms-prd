@@ -45,5 +45,13 @@ Notes and Downloads tabs (they were custom rows of the Open edX fit audit). For 
 the Open edX scope too, because the Open edX learning app shows them under the video. Every other topic type
 keeps 035 as it was.
 
+**Amended 10 Dec 2026: adding a note shows in both scopes** (Nelson) — The Notes tab showed in the Open edX scope,
+but the ways to add a note were still hidden there (tagged as custom: Open edX notes cannot anchor to a transcript
+line), so Notes always read 0. Now **Add Note** (Transcript tab), **Note** beside the active line and the note dot
+show in both scopes. A note is saved at a moment of the video, the line's timestamp. The Notes empty state names
+those two controls instead of a "+ button below" that did not exist. Prototype: PR
+[524](https://github.com/nvjeronimo/skillup-lms-prototype/pull/524). Rejected: keeping it hidden and only fixing the
+empty-state copy, because it left the Notes tab a dead end in the default scope.
+
 **Alternatives rejected** — Treating *Unable to load downloads* as a design: rejected, it is a dev defect. Editing
 the approved Ready for Dev screens in place: rejected; the mirror starts on a DRAFT page.
