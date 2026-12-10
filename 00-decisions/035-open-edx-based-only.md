@@ -41,3 +41,6 @@ it up as a candidate for research and approval instead of drawing it in.
 
 **Alternatives rejected** — Private 1-to-1 Q&A (needs a paid LTI tool or a custom build); red for past due; keeping
 custom notification types as samples.
+
+**Amended by** — [044](044-notes-and-downloads-under-video.md) (10 Dec 2026): a video topic shows the Notes and Downloads
+tabs in the Open edX scope too.

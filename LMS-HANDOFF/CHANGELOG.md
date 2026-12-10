@@ -20,6 +20,14 @@ Since v3.3 (24 Jul 2026) the entries are dated; v3.4 marks the entries of 4 to 1
 
 Version bump for the entries of 4 to 16 Nov 2026 below, which were missing from this changelog until 16 Nov. A documentation release: the DS itself has had no v3.x release since v3.3; its components are versioned one by one since 8 Oct 2026 (`03-design-system/component-versions.md`).
 
+## 2026-12-09 · Decision 047: on a phone the player footer is Previous, the counter, and Next
+
+Nelson confirmed the mobile footer standard below 767 px ([decision 047](../00-decisions/047-player-mobile-footer-previous-next.md)). Previous is the icon only (←), 44×44, accessible name *Previous*. Next is *Next →*, 44 px tall, Secondary until the topic is completed, then Primary. Only the counter sits between them (*16 of 38*, no topic title). Tablet and desktop keep *Previous* as text. The 44 px comes from the large touch targets on by default under 767 px (8 Oct 2026, prototype PR 75); the DS small control is 36 px. Applied in Figma to 53 Ready for Dev mobile footers; the old footers are kept in a BACKUP frame on the DRAFT audit page ([9104:487](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9104-487)). Four new states on the Reading page ([9109:20443](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9109-20443)): first topic (Previous disabled), last topic (Next disabled), end of module (Primary *Go to next Module*), end of course (Primary Success *Go to next Course*). Prototype draft [PR 507](https://github.com/nvjeronimo/skillup-lms-prototype/pull/507). Matches Jira SK-12446. Still open: quiz frame `5204:102561` (whether Next stays Primary) and the *MODULE/COURSE COMPLETED* caption, which does not fit 343 px.
+
+## 2026-12-09 · Decision 046: video player subtitles, planned
+
+After a meeting with Kirti Mishra and Mohammad Rashid, Nelson decided to prepare video subtitles ([decision 046](../00-decisions/046-video-player-subtitles.md)). Scope: a subtitle atom in the design system; the video player component with a subtitle showing; a demonstration screen with the subtitle playing over the video. First a DRAFT page in Figma (Video page, Ready for Dev reference [3982:65093](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=3982-65093)), then a draft pull request in the prototype. No approved screen changes. The design is planned, not yet drawn. Still open: subtitle style, the language menu, the CC toggle, and tablet, mobile and docked behaviour.
+
 ## 2026-12-04 · Decision 031 amended: SCORM keeps the full panel width
 
 - A SCORM package is the exception to the 1200 content column: it keeps the full panel width, as the video player;
@@ -37,6 +45,14 @@ Version bump for the entries of 4 to 16 Nov 2026 below, which were missing from 
   *Survey grid cell*, *Survey grid row*, *Poll result row*. Every use in the Poll and Survey sets is an instance.
 - *Your answer* in Poll results is now a DS `Badge` (Soft, sm, Brand), was plain text.
 - The three DS gaps stand; the DS gaps sheet texts for gaps 1 and 3 describe the new parts.
+
+## 2026-12-03 · Decision 045: no content-type prefixes in topic titles
+
+Nelson ([decision 045](../00-decisions/045-no-content-type-prefixes-in-topic-titles.md)): topic titles do not show *Reading:*, *Video:*, *Hands-on Lab:*, *Practice Quiz:*, *Graded Quiz:*, *Final Project:* or *(1 Question)*. The type is the badge and its icon. Scope, as in prototype draft [PR 506](https://github.com/nvjeronimo/skillup-lms-prototype/pull/506): the Course Journey (desktop, collapsed rail, mobile drawer), the topic header, Previous/Next on tablet and desktop (mobile shows no title), the Course Detail outline, dashboard cards and *Up next*, in-course search, and the browser tab title; every breakpoint and the completed, in progress and locked states. Exceptions: the Dates tab and the calendar keep *Module 1 · Graded Quiz: …*; a word that belongs to the real name stays; dashboard *Due this week* may show the type in brackets after the title; the collapsed rail's aria-label is *title, type, status*. This answers open question 6 in `course-details-metadata-map.md` for the design. Still open for Sam: whether the prefixes are in the Studio titles or added by the outline.
+
+## 2026-12-03 · Decision 044: Notes and Downloads stay as Sam built them
+
+After a design QA of Sam's learning-demo (Open edX MFE on the dev environment), Nelson ([decision 044](../00-decisions/044-notes-and-downloads-under-video.md)): under the video, three tabs, Transcript / Notes / Downloads, with a count on Notes and Downloads (for example *Downloads 2*). Mirror it in Figma first (Video page, Ready for Dev reference [3982:65093](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=3982-65093)), then in the prototype. Work started on a DRAFT page (*DRAFT 2026-12-03 Notes + Downloads (Sam)*); no approved screen changed. *Unable to load downloads* on the learning-demo is a dev defect, not a design.
 
 ## 2026-12-02 · Poll and Survey: proposal screens in the ICP
 

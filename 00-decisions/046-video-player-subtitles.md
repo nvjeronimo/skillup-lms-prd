@@ -1,0 +1,38 @@
+---
+id: 046
+title: Video player subtitles — a subtitle atom, the player showing one, and a demonstration screen (planned)
+date: 2026-12-09
+status: accepted
+audience: [designer, dev]
+track: ICP
+phase: 1
+---
+**Decision** — Prepare subtitles on the video player, in three parts: (a) a subtitle atom in the design system;
+(b) the video player component with a subtitle showing; (c) a demonstration screen with the subtitle playing over
+the video. The design is **planned, not yet designed**. No approved screen changes.
+
+**Why**
+- Nelson, 9 Dec 2026, on a voice call after a meeting with Kirti Mishra and Mohammad Rashid about open points in
+  the ICP and the LMS. He asked for the state in which a subtitle is playing over the video, and rated the work
+  simple. The same call fixed the three parts above.
+- Style, the language menu, the CC toggle, and tablet, mobile and docked behaviour are not decided yet, so the
+  work starts on a DRAFT page and a draft pull request.
+
+**Source** — Nelson, voice call, 9 Dec 2026, after a meeting with Kirti Mishra and Mohammad Rashid.
+
+**edX basis** — An Open edX video can carry transcript tracks. This decision is how a subtitle is shown on our
+player. It does not change what Studio stores. The caption controls are not designed yet.
+
+**Design** — First a DRAFT page in Figma, *LMS ICP Phase 1*, Video page. Ready for Dev reference
+[`3982:65093`](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=3982-65093). Then a
+draft pull request in the prototype. No approved screen is touched.
+
+**Dev impact** — None until the draft exists. When it does: a subtitle atom, the video player component with a
+subtitle visible, and one demonstration screen of the subtitle playing over the video. Do not change Ready for
+Dev frames for this.
+
+**Still open** — Subtitle style (size, background, position above the controls), the language menu, the CC
+toggle, and how it behaves on tablet, mobile and the docked video.
+
+**Alternatives rejected** — Drawing the subtitle onto the approved Video screens: rejected; a DRAFT page first,
+then a draft pull request.
