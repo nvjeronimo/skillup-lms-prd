@@ -28,6 +28,15 @@ Nelson confirmed the mobile footer standard below 767 px ([decision 047](../00-d
 
 After a meeting with Kirti Mishra and Mohammad Rashid, Nelson decided to prepare video subtitles ([decision 046](../00-decisions/046-video-player-subtitles.md)). Scope: a subtitle atom in the design system; the video player component with a subtitle showing; a demonstration screen with the subtitle playing over the video. First a DRAFT page in Figma (Video page, Ready for Dev reference [3982:65093](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=3982-65093)), then a draft pull request in the prototype. No approved screen changes. The design is planned, not yet drawn. Still open: subtitle style, the language menu, the CC toggle, and tablet, mobile and docked behaviour.
 
+## 2026-12-04 · Decision 031 amended: SCORM keeps the full panel width
+
+- A SCORM package is the exception to the 1200 content column: it keeps the full panel width, as the video player;
+  the rest of the topic still stops at `Container/content-max-width` (Nelson).
+- Phone video player: 16:9, 343×193 at a 375 screen.
+- Video tabs, transcript rows and Feedback: not capped in the ICP (their own 24 padding); dev caps them at 1200 per
+  decision 031. The two sidebar-collapsed desktop screens stay uncapped.
+- ICP Hub: Design standards and decision 031 updated.
+
 ## 2026-12-04 · Poll and Survey: local parts rebuilt from DS instances
 
 [`poll-survey.md`](poll-survey.md) §6. ICP section 10, not Ready for Dev.
