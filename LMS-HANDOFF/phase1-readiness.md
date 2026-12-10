@@ -214,7 +214,7 @@ The Transcript tab list should automatically scroll to keep the currently-playin
     or a pseudo-element, without overlapping a neighbour. It applies to every interactive control: buttons, tabs,
     icons, links, sliders.
   - **Where it is stated in Figma (since 10 Oct 2026):** once per handoff page, as one *Accessibility* annotation
-    on a mobile screen, not on each control. Video Lessons: `ICP-Video-transcript-mobile` (`3985:61038`). Quizzes:
+    on a mobile screen, not on each control. Video Lessons: `ICP-Video-transcript-mobile` (`9187:921`). Quizzes:
     `ICP-Quiz-A-practice-mobile` (`5155:53481`). Reading: `ICP-Reading-article-mobile` (`5685:171926`). Lab:
     `ICP-Lab-google-ready-mobile` (`6806:178104`). A new handoff page gets one such annotation; a control does not.
   - **Exceptions go on the component**, in its description in the DS. One today: `_Video action button`, whose
