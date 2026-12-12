@@ -43,3 +43,11 @@ tablet 960, mobile 375 and the docked player, the player with CC off, CC on and 
 proposal, not in the prototype), and the annotation of defaults and open questions. The components
 `LMS/ICP/Player/Subtitle` and `LMS/ICP/Player/Subtitle-Menu` are still local to the ICP file and are to move to the SKO
 DS. The Dark board does not have these screens yet.
+
+**Amended 12 Dec 2026: one box as wide as its longest line** (Nelson) — The caption stays one box with one
+`bg/overlay` background. Its width is the width of its longest line, never wider, even when the other lines are
+shorter; at most the video width minus 16 px on each side. CSS alone keeps a wrapped box as wide as the space it
+wrapped in, so the prototype measures the wrapped lines and sets the box width (prototype PR 536, `useCaptionFit` in
+`components/organisms/VideoPlayer.tsx`; it replaces the per-line backgrounds tried in PR 535 the same day). In the
+SKO DS, `LMS/ICP/Player/Subtitle` hugs its text: lines are broken with a soft line break where the player would
+wrap, and the box follows the longest line.
