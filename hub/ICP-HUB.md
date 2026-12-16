@@ -222,6 +222,7 @@ Nelson's rules for every screen and component.
 * Every target is at least 44 × 44 on a phone; a link inside a row makes the whole row its target. (21 Oct)
 * Below 767 px the player footer is one standard: Previous is the icon only (←, 44×44, aria-label Previous), only the counter sits between the buttons ("16 of 38", no topic title), and Next is "Next →", 44 px tall, Secondary until the topic is completed and then Primary. Tablet and desktop keep Previous as text. The 44 px is the large touch target on by default under 767 px (8 Oct 2026, prototype PR 75); the DS small control is 36 px. ([decision 047](https://github.com/nvjeronimo/skillup-lms-prd/blob/main/00-decisions/047-player-mobile-footer-previous-next.md), 9 Dec; prototype draft [PR 507](https://github.com/nvjeronimo/skillup-lms-prototype/pull/507).)
 * The Staff Bar shows only on the course page and in the player. Its Studio link (*View course in Studio* / *View unit in Studio*) opens in the same tab, so it has no external-link icon; the icon is only for links that open a new tab. ([decision 048](https://github.com/nvjeronimo/skillup-lms-prd/blob/main/00-decisions/048-staff-bar-studio-link-same-tab.md), 16 Dec; prototype [PR 552](https://github.com/nvjeronimo/skillup-lms-prototype/pull/552).)
+* The ORA uses Open edX's own accordion view; our stepper is option B (extra development, still to be approved). ([decision 049](https://github.com/nvjeronimo/skillup-lms-prd/blob/main/00-decisions/049-ora-accordion-primary-stepper-option-b.md), 16 Dec; prototype [PR 553](https://github.com/nvjeronimo/skillup-lms-prototype/pull/553).)
 * Selects use the DS Select: no browser arrow. (21 Oct)
 * Non-modal panels (such as the AI Assistant window) close on a press outside them; focus stays where the learner pressed, and the buttons that open them do not close them. A full-screen phone sheet is the exception. (27 Oct)
 
@@ -403,6 +404,11 @@ QA checklist, per component 9 checks
 
 What was decided, when, and by whom. The linked document holds the reasoning. Reopen one only with new evidence.
 
+1. <a id="decision-049"></a>16 Dec 2026 · Nelson
+
+   ### Decision 049: the ORA uses Open edX's own accordion view; our stepper is option B
+
+   The ORA uses Open edX's own accordion view, the one SkillUp shows today. It has a Status line, numbered step rows that fold open, a due date and status badge on each learner step, and Your grade last. Our stepper (prototype and ICP section 08) becomes option B: it needs extra development and is still to be reviewed and approved. It covers what SkillUp runs: Staff only and Peer + Staff, where the staff grade can come before any peer review and the peer step then reads "0 completed". There is one answer box per prompt, with the text required and the file optional (PDF and images). Open edX's not-open, closed and cancelled messages are included. Learner Training, team ORAs, the leaderboard, resubmission and per-criterion comments are available in Open edX but not used, so they are not drawn. Two points were proposed for Nelson to confirm: due dates shown (the Studio default, Jan 1, 2029), and completion when the grade is published, as openedx/completion does, rather than after the learner's last step. Prototype [PR 553](https://github.com/nvjeronimo/skillup-lms-prototype/pull/553) (open). ICP accordion screens to follow. [Decision 049](https://github.com/nvjeronimo/skillup-lms-prd/blob/main/00-decisions/049-ora-accordion-primary-stepper-option-b.md).
 1. <a id="decision-048"></a>16 Dec 2026 · Nelson
 
    ### Decision 048: the Studio link opens in the same tab, with no external-link icon; the Staff Bar shows only on the course page and in the player
