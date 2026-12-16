@@ -109,14 +109,14 @@ Own response displayed alongside the same rubric form.
 | Failed / low score | Retry path if resubmission is allowed |
 
 #### Cross-cutting shell
-- **The stepper** — which step am I on, which are locked, what unlocks each
+- **The step list** — which step am I on, which are locked, what unlocks each. Since 16 Dec 2026 this is Open edX's own accordion (numbered step rows that fold open, a due date and a status badge on each learner step); our horizontal stepper is option B, not for dev ([decision 049](../../00-decisions/049-ora-accordion-primary-stepper-option-b.md)). The ORA completes when its grade is published.
 - **Per-step deadlines** — each step can have its own
 - **Top Responses** — optional showcase of the best submissions (up to 1h delay)
 - **Feedback on feedback** — optionally rate the usefulness of peer comments
 
 ### Rough count
 
-**~20 distinct states across 6 steps**, plus the stepper shell. For comparison, a Reading topic has 3 states. ORA is by far the most expensive topic type to design and build.
+**~20 distinct states across 6 steps**, plus the step-list shell. For comparison, a Reading topic has 3 states. ORA is by far the most expensive topic type to design and build.
 
 ## 5. Platform constraints to respect
 
