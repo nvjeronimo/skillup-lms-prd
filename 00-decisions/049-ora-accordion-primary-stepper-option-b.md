@@ -27,7 +27,7 @@ The ORA covers what SkillUp runs, with no extra development:
 - **Availability:** Open edX's messages when the ORA is not open yet, has closed, or the course team cancelled the submission.
 - **Available in Open edX but not used by SkillUp, so not drawn:** Learner Training, team ORAs, the leaderboard, learner resubmission, and per-criterion comments.
 
-**Proposed with this decision, for Nelson to confirm**
+**Also decided (Nelson confirmed both on 16 Dec 2026)**
 
 - **Due dates shown.** Each learner step shows its due date, as Open edX does. SkillUp leaves the Studio default, "Jan 1, 2029". Elsewhere the prototype hides due dates (decision 036 hides the Dates tab on self-paced courses).
 - **Completion when the grade is published.** An ORA is a scored block. openedx/completion (`scorable_block_completion`) marks it complete when its score is published, and ora2 has no completion logic of its own. In Staff only and Peer + Staff, the ORA completes after the staff grade, not when the learner finishes their last step. This replaces the earlier prototype rule that the ORA completes after the response and the required peer reviews, without waiting for the grade.
@@ -43,7 +43,7 @@ The ORA covers what SkillUp runs, with no extra development:
 - **Prototype:** [PR 553](https://github.com/nvjeronimo/skillup-lms-prototype/pull/553) (open, not merged).
   - The accordion is the default.
   - The Demo menu gains *ORA layout* (Accordion / Stepper (option B)) and *ORA availability*.
-  - Peer + Staff is added, along with one answer box per prompt, the dates and completion on the grade.
+  - Peer + Staff is added, along with one answer box per prompt, the dates and completion on the grade (both confirmed by Nelson on 16 Dec 2026).
 - **ICP** (`Wz2TCYFVr0hD8tJNiLajLt`), section 08: still to do.
   - Draw the accordion screens.
   - Mark the existing stepper screens as option B.
