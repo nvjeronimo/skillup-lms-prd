@@ -20,6 +20,10 @@ Since v3.3 (24 Jul 2026) the entries are dated; v3.4 marks the entries of 4 to 1
 
 Version bump for the entries of 4 to 16 Nov 2026 below, which were missing from this changelog until 16 Nov. A documentation release: the DS itself has had no v3.x release since v3.3; its components are versioned one by one since 8 Oct 2026 (`03-design-system/component-versions.md`).
 
+## 2026-12-16 · Decision 050: dark mode out of scope for the whole platform in this phase
+
+[Decision 050](../00-decisions/050-dark-mode-out-of-scope-phase-1.md). What goes to build in this phase is the light theme, on every platform page, the player and every topic type. Dark stays on some demo screens and in the prototype; Ready for Dev pages are light only and their header says *Dark out of scope this cycle*. The DS keeps its dark values.
+
 ## 2026-12-16 · ORA Ready for dev: Open edX's accordion view
 
 Nelson approved the ORA for build on 16 Dec 2026 ([decision 049](../00-decisions/049-ora-accordion-primary-stepper-option-b.md)). New ICP page *Phase 1 · ORA (Open Response Assessment) - Ready for Dev* ([Figma](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9595-159381)), after the Lab page: 21 screens tagged Ready for DEV, 7 states × desktop 1440, tablet 960 and mobile 375 (your response, assess peers, graded by staff, waiting for the grade in Staff only, not open, closed, cancelled), built in the canonical player shell from the accordion screens of section 08.
@@ -28,7 +32,7 @@ Nelson approved the ORA for build on 16 Dec 2026 ([decision 049](../00-decisions
 
 **DS gap:** the step rows are local frames on DS tokens; the DS has no ORA step-row component yet (Dev note on the page). On a phone the Grade Panel's breakdown label wrapped by hand.
 
-**Fixes in section 08, matched to the prototype (PR 553):** the two notes that still said "for Nelson to confirm" now record the decision; the Staff only waiting screen (A4) read "Waiting for peer assessment" and now reads "Waiting for the course team", with the "Your part is done" notice under it; the not open, closed and cancelled notices (A5–A7) carried leftover text from another course and now show only the notice copy. Dark is not drawn.
+**Fixes in section 08, matched to the prototype (PR 553):** the two notes that still said "for Nelson to confirm" now record the decision; the Staff only waiting screen (A4) read "Waiting for peer assessment" and now reads "Waiting for the course team", with the "Your part is done" notice under it; the not open, closed and cancelled notices (A5–A7) carried leftover text from another course and now show only the notice copy. Dark is out of scope this cycle (decision 050).
 
 ## 2026-12-16 · Decision 048: Studio link in the same tab, no external-link icon; Staff Bar on the course page and in the player only
 
