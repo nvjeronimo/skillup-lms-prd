@@ -28,7 +28,7 @@ Nelson approved the ORA for build on 16 Dec 2026 ([decision 049](../00-decisions
 
 **DS gap:** the step rows are local frames on DS tokens; the DS has no ORA step-row component yet (Dev note on the page). On a phone the Grade Panel's breakdown label wrapped by hand.
 
-**Fixes in section 08:** the two notes that still said "for Nelson to confirm" now record the decision; the Staff only waiting screen (A4) read "Waiting for peer assessment" and now reads "Waiting for the course team"; screens A5–A7 carried an unrelated prompt and now show the control-plan prompt.
+**Fixes in section 08, matched to the prototype (PR 553):** the two notes that still said "for Nelson to confirm" now record the decision; the Staff only waiting screen (A4) read "Waiting for peer assessment" and now reads "Waiting for the course team", with the "Your part is done" notice under it; the not open, closed and cancelled notices (A5–A7) carried leftover text from another course and now show only the notice copy. Dark is not drawn.
 
 ## 2026-12-16 · Decision 048: Studio link in the same tab, no external-link icon; Staff Bar on the course page and in the player only
 
