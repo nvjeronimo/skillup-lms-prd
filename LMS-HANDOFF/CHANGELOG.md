@@ -20,6 +20,16 @@ Since v3.3 (24 Jul 2026) the entries are dated; v3.4 marks the entries of 4 to 1
 
 Version bump for the entries of 4 to 16 Nov 2026 below, which were missing from this changelog until 16 Nov. A documentation release: the DS itself has had no v3.x release since v3.3; its components are versioned one by one since 8 Oct 2026 (`03-design-system/component-versions.md`).
 
+## 2026-12-16 · ORA Ready for dev: Open edX's accordion view
+
+Nelson approved the ORA for build on 16 Dec 2026 ([decision 049](../00-decisions/049-ora-accordion-primary-stepper-option-b.md)). New ICP page *Phase 1 · ORA (Open Response Assessment) - Ready for Dev* ([Figma](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9595-159381)), after the Lab page: 21 screens tagged Ready for DEV, 7 states × desktop 1440, tablet 960 and mobile 375 (your response, assess peers, graded by staff, waiting for the grade in Staff only, not open, closed, cancelled), built in the canonical player shell from the accordion screens of section 08.
+
+**Option B:** the horizontal stepper (section 08 copies) sits on the same page in a section marked *Option B · Not for dev*, outside the Ready frame and banner.
+
+**DS gap:** the step rows are local frames on DS tokens; the DS has no ORA step-row component yet (Dev note on the page). On a phone the Grade Panel's breakdown label wrapped by hand.
+
+**Fixes in section 08:** the two notes that still said "for Nelson to confirm" now record the decision; the Staff only waiting screen (A4) read "Waiting for peer assessment" and now reads "Waiting for the course team"; screens A5–A7 carried an unrelated prompt and now show the control-plan prompt.
+
 ## 2026-12-16 · Decision 048: Studio link in the same tab, no external-link icon; Staff Bar on the course page and in the player only
 
 [Decision 048](../00-decisions/048-staff-bar-studio-link-same-tab.md).
