@@ -20,6 +20,21 @@ Since v3.3 (24 Jul 2026) the entries are dated; v3.4 marks the entries of 4 to 1
 
 Version bump for the entries of 4 to 16 Nov 2026 below, which were missing from this changelog until 16 Nov. A documentation release: the DS itself has had no v3.x release since v3.3; its components are versioned one by one since 8 Oct 2026 (`03-design-system/component-versions.md`).
 
+## 2026-12-16 · Decision 048: Studio link in the same tab, no external-link icon; Staff Bar on the course page and in the player only
+
+[Decision 048](../00-decisions/048-staff-bar-studio-link-same-tab.md).
+
+**Labels:** *View course in Studio* on the course page, which opens `/course/{courseId}`. *View unit in Studio* in the player, which opens `/container/{unitId}`. These are the Open edX defaults adopted on 15 Dec.
+
+**Same tab, no icon:** Kirti confirmed that on SkillUp today the link opens in the same tab. Navdeep's rule is that the external-link icon means a new tab, so the icon is removed.
+
+**Where the bar shows:** Kirti also confirmed that the Staff Bar appears only on the course page and in the courseware, not on Dashboard or My Learning.
+
+**Applied:**
+- Prototype: [PR 548](https://github.com/nvjeronimo/skillup-lms-prototype/pull/548) (merged) and [PR 552](https://github.com/nvjeronimo/skillup-lms-prototype/pull/552).
+- DS: MasqueradeWidget (8 desktop variants) and Staff Sheet (6 states). The icon is hidden and the descriptions are updated, waiting for publication.
+- ICP: the Staff Bar section `9303:204343` and its Dev Notes `9502:1019815`. The icon is hidden on all 18 Studio buttons.
+
 ## 2026-12-09 · Decision 047: on a phone the player footer is Previous, the counter, and Next
 
 Nelson confirmed the mobile footer standard below 767 px ([decision 047](../00-decisions/047-player-mobile-footer-previous-next.md)). Previous is the icon only (←), 44×44, accessible name *Previous*. Next is *Next →*, 44 px tall, Secondary until the topic is completed, then Primary. Only the counter sits between them (*16 of 38*, no topic title). Tablet and desktop keep *Previous* as text. The 44 px comes from the large touch targets on by default under 767 px (8 Oct 2026, prototype PR 75); the DS small control is 36 px. Applied in Figma to 53 Ready for Dev mobile footers; the old footers are kept in a BACKUP frame on the DRAFT audit page ([9104:487](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9104-487)). Four new states on the Reading page ([9109:20443](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9109-20443)): first topic (Previous disabled), last topic (Next disabled), end of module (Primary *Go to next Module*), end of course (Primary Success *Go to next Course*). Prototype draft [PR 507](https://github.com/nvjeronimo/skillup-lms-prototype/pull/507). Matches Jira SK-12446. Still open: quiz frame `5204:102561` (whether Next stays Primary) and the *MODULE/COURSE COMPLETED* caption, which does not fit 343 px.

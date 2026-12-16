@@ -61,11 +61,12 @@ Each record carries frontmatter (`id`, `title`, `date`, `status`, `audience`, `t
 | 045 | Topic titles show no content-type prefix; the type is only the badge and its icon | ICP | 1 | accepted | designer, dev, stakeholder | [045](045-no-content-type-prefixes-in-topic-titles.md) |
 | 046 | Video player subtitles — a subtitle atom, the player showing one, and a demonstration screen (planned) | ICP | 1 | accepted | designer, dev | [046](046-video-player-subtitles.md) |
 | 047 | Below 767 px the player footer is icon-only Previous, the counter, and Next with its text | ICP | 1 | accepted | designer, dev | [047](047-player-mobile-footer-previous-next.md) |
+| 048 | The Staff Bar's Studio link opens in the same tab, with no external-link icon; the bar shows only on the course page and in the player | LMS | 1 | accepted | designer, dev | [048](048-staff-bar-studio-link-same-tab.md) |
 
 ## Filter by track
 
 - **ICP** (immersive & content types): 001, 002, 004, 006, 008, 009, 011, 019, 020, 021, 022, 023, 037, 038, 042, 044, 045, 046, 047
-- **LMS** (platform pages): 005, 007, 010, 025 *(more to come as the Platform Pages track develops)*, 029, 034, 035, 036, 039, 040, 041, 043
+- **LMS** (platform pages): 005, 007, 010, 025 *(more to come as the Platform Pages track develops)*, 029, 034, 035, 036, 039, 040, 041, 043, 048
 - **Foundations** (design system): 003, 012, 013, 014, 015, 016, 017, 018, 024, 026, 027, 028, 032, 033
 
 ## Filter by audience
