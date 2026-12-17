@@ -44,3 +44,5 @@ custom notification types as samples.
 
 **Amended by** — [044](044-notes-and-downloads-under-video.md) (10 Dec 2026): a video topic shows the Notes and Downloads
 tabs in the Open edX scope too.
+
+**Amended by** — [051](051-topic-tabs-primary-and-downloads.md) (17 Dec 2026): topic types with files of ours show their primary tab and Downloads in the Open edX scope.

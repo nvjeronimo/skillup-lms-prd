@@ -20,6 +20,10 @@ Since v3.3 (24 Jul 2026) the entries are dated; v3.4 marks the entries of 4 to 1
 
 Version bump for the entries of 4 to 16 Nov 2026 below, which were missing from this changelog until 16 Nov. A documentation release: the DS itself has had no v3.x release since v3.3; its components are versioned one by one since 8 Oct 2026 (`03-design-system/component-versions.md`).
 
+## 2026-12-17 · Decision 051: primary tab + Downloads on the topic types with files of ours
+
+[Decision 051](../00-decisions/051-topic-tabs-primary-and-downloads.md). ORA, a lab with downloads, Lesson Page, Podcast and VILT show their primary tab and Downloads (n) under the Topic Header, as the video does, in the Open edX scope too. Notes stay on the video; Reading, quiz, SCORM, partner labs and YouTube keep no tab bar. Prototype [PR 558](https://github.com/nvjeronimo/skillup-lms-prototype/pull/558).
+
 ## 2026-12-16 · Decision 050: dark mode out of scope for the whole platform in this phase
 
 [Decision 050](../00-decisions/050-dark-mode-out-of-scope-phase-1.md). What goes to build in this phase is the light theme, on every platform page, the player and every topic type. Dark stays on some demo screens and in the prototype; Ready for Dev pages are light only and their header says *Dark out of scope this cycle*. The DS keeps its dark values.
