@@ -64,6 +64,7 @@ Each record carries frontmatter (`id`, `title`, `date`, `status`, `audience`, `t
 | 048 | The Staff Bar's Studio link opens in the same tab, with no external-link icon; the bar shows only on the course page and in the player | LMS | 1 | accepted | designer, dev | [048](048-staff-bar-studio-link-same-tab.md) |
 | 049 | The ORA uses Open edX's own accordion view; our stepper is option B; due dates shown; the ORA completes when its grade is published | ICP | 1 | accepted | designer, dev, stakeholder | [049](049-ora-accordion-primary-stepper-option-b.md) |
 | 050 | Dark mode is out of scope for the whole platform in this phase; dark only on demo screens and in the prototype | ICP + LMS | 1 | accepted | designer, dev, stakeholder | [050](050-dark-mode-out-of-scope-phase-1.md) |
+| 051 | Topic types with files of ours show their primary tab and Downloads, as the video does | ICP | 1 | accepted | designer, dev | [051](051-topic-tabs-primary-and-downloads.md) |
 
 ## Filter by track
 

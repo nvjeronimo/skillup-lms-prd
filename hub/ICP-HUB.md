@@ -222,6 +222,7 @@ Nelson's rules for every screen and component.
 * Every target is at least 44 × 44 on a phone; a link inside a row makes the whole row its target. (21 Oct)
 * Below 767 px the player footer is one standard: Previous is the icon only (←, 44×44, aria-label Previous), only the counter sits between the buttons ("16 of 38", no topic title), and Next is "Next →", 44 px tall, Secondary until the topic is completed and then Primary. Tablet and desktop keep Previous as text. The 44 px is the large touch target on by default under 767 px (8 Oct 2026, prototype PR 75); the DS small control is 36 px. ([decision 047](https://github.com/nvjeronimo/skillup-lms-prd/blob/main/00-decisions/047-player-mobile-footer-previous-next.md), 9 Dec; prototype draft [PR 507](https://github.com/nvjeronimo/skillup-lms-prototype/pull/507).)
 * The Staff Bar shows only on the course page and in the player. Its Studio link (*View course in Studio* / *View unit in Studio*) opens in the same tab, so it has no external-link icon; the icon is only for links that open a new tab. ([decision 048](https://github.com/nvjeronimo/skillup-lms-prd/blob/main/00-decisions/048-staff-bar-studio-link-same-tab.md), 16 Dec; prototype [PR 552](https://github.com/nvjeronimo/skillup-lms-prototype/pull/552).)
+* Topic types with files of ours show their primary tab and Downloads (n), as the video does; Notes only on the video; Reading, quiz, SCORM, partner labs and YouTube have no tab bar (decision 051, 17 Dec).
 * Dark mode is out of scope this phase, for the whole platform: dark only on demo screens and in the prototype; Ready for Dev pages are light only (decision 050, 16 Dec).
 * The ORA uses Open edX's own accordion view; our stepper is option B (extra development, still to be approved). Each learner step shows its due date, and the ORA completes when its grade is published. ([decision 049](https://github.com/nvjeronimo/skillup-lms-prd/blob/main/00-decisions/049-ora-accordion-primary-stepper-option-b.md), 16 Dec; prototype [PR 553](https://github.com/nvjeronimo/skillup-lms-prototype/pull/553).)
 * Selects use the DS Select: no browser arrow. (21 Oct)
@@ -405,6 +406,11 @@ QA checklist, per component 9 checks
 
 What was decided, when, and by whom. The linked document holds the reasoning. Reopen one only with new evidence.
 
+1. <a id="decision-051"></a>17 Dec 2026 · Nelson
+
+   ### Decision 051: topic types with files of ours show their primary tab and Downloads, as the video does
+
+   The tabs the dev team built under the video carry to the other topic types with files of ours, in the Open edX scope too: ORA (Project · Downloads), a lab with downloads (Lab · Downloads), Lesson Page (Lesson · Downloads), Podcast (Episode · Downloads) and VILT (Session or Recording · Downloads). Notes stay on the video. Reading, quiz, SCORM, partner labs and YouTube keep no tab bar. Prototype [PR 558](https://github.com/nvjeronimo/skillup-lms-prototype/pull/558). [Decision 051](https://github.com/nvjeronimo/skillup-lms-prd/blob/main/00-decisions/051-topic-tabs-primary-and-downloads.md).
 1. <a id="decision-050"></a>16 Dec 2026 · Nelson
 
    ### Decision 050: dark mode is out of scope for the whole platform in this phase

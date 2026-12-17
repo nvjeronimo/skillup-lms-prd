@@ -64,3 +64,5 @@ empty and Downloads error, each with its note. The search field and the tag filt
 [PR 525](https://github.com/nvjeronimo/skillup-lms-prototype/pull/525) and
 [PR 526](https://github.com/nvjeronimo/skillup-lms-prototype/pull/526), merged. The open questions on that DRAFT page
 (the tab container, *Download all resources*, the count in the error state) are not answered by this promotion.
+
+**Amended by** — [051](051-topic-tabs-primary-and-downloads.md) (17 Dec 2026): ORA, a lab with downloads, Lesson Page, Podcast and VILT now show their primary tab and Downloads too. Notes stay on the video.
