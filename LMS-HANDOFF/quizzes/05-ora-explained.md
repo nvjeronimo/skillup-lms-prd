@@ -74,7 +74,7 @@ That means each step needs its own screen *and* its own set of states, plus the 
 | Pre-submit | Confirmation — "after you submit you cannot edit" |
 | Submitted | Read-only view of what was sent |
 | Past due / closed | No submission possible, explanation |
-| Cancelled by staff | Score zeroed unless resubmission allowed |
+| Cancelled by staff | Score zeroed unless resubmission allowed. **Not in use at SkillUp** (Kirti, 21 Dec 2026): they reset assessments and have never cancelled them ([decision 054](../../00-decisions/054-ora-reset-not-cancelled.md)). Screens A7 / A7.2 / A7.3 are in Archive. |
 
 #### Step 2 — Learner Training (if enabled)
 | State | What it needs |
@@ -93,7 +93,7 @@ That means each step needs its own screen *and* its own set of states, plus the 
 | Overdue on reviews | Nudge: "your peers are waiting on you" |
 
 #### Step 4 — Self Assessment
-Own response displayed alongside the same rubric form.
+Own response displayed alongside the same rubric form. Covered in the ORA design since 21 Dec 2026: SkillUp has used self-assessment, so Self only is drawn (S1–S3, desktop, tablet, mobile) with Staff only and Peer + Staff ([decision 053](../../00-decisions/053-ora-self-assessment-covered.md)).
 
 #### Step 5 — Waiting
 | State | What it needs |
@@ -110,6 +110,7 @@ Own response displayed alongside the same rubric form.
 
 #### Cross-cutting shell
 - **The step list** — which step am I on, which are locked, what unlocks each. Since 16 Dec 2026 this is Open edX's own accordion (numbered step rows that fold open, a due date and a status badge on each learner step); our horizontal stepper is option B, not for dev ([decision 049](../../00-decisions/049-ora-accordion-primary-stepper-option-b.md)). The ORA completes when its grade is published.
+- **Reading material** — since 21 Dec 2026 the instructions live in a separate unit; the ORA unit does not include those blocks ([decision 052](../../00-decisions/052-ora-reading-material-separate-unit.md)).
 - **Per-step deadlines** — each step can have its own
 - **Top Responses** — optional showcase of the best submissions (up to 1h delay)
 - **Feedback on feedback** — optionally rate the usefulness of peer comments
@@ -120,7 +121,7 @@ Own response displayed alongside the same rubric form.
 
 ## 5. Platform constraints to respect
 
-- **One ORA per unit** — Open edX docs: *"Avoid multiple ORA components in single course units."*
+- **One ORA per unit** — Open edX docs: *"Avoid multiple ORA components in single course units."* Reading material for the ORA sits in a neighbouring unit ([decision 052](../../00-decisions/052-ora-reading-material-separate-unit.md)).
 - Response limit ~10,000 words
 - File uploads: 500 MB cumulative cap, description required per file
 - ORA **does not respect cohorts** natively
@@ -130,6 +131,6 @@ Own response displayed alongside the same rubric form.
 ## 6. Open questions
 
 1. **QZ4** — in phase 1, wrap the legacy ORA iframe or adopt `frontend-app-ora`?
-2. Which steps will our courses actually enable? SKOAIH01 uses Response → Peer → Grade, with no training and no self-assessment. If that is the standard, the phase-1 scope drops from ~20 states to roughly 12.
+2. ~~Which steps will our courses actually enable?~~ Answered 16–21 Dec 2026: Staff only, Peer + Staff and Self only ([decisions 049](../../00-decisions/049-ora-accordion-primary-stepper-option-b.md) and [053](../../00-decisions/053-ora-self-assessment-covered.md)). Learner Training stays unused.
 3. Will Final Project stay ungraded, or start counting toward the final grade?
 4. Do we need staff-side grading screens, or is that out of ICP scope (staff use the Studio/legacy UI)?

@@ -65,16 +65,19 @@ Each record carries frontmatter (`id`, `title`, `date`, `status`, `audience`, `t
 | 049 | The ORA uses Open edX's own accordion view; our stepper is option B; due dates shown; the ORA completes when its grade is published | ICP | 1 | accepted | designer, dev, stakeholder | [049](049-ora-accordion-primary-stepper-option-b.md) |
 | 050 | Dark mode is out of scope for the whole platform in this phase; dark only on demo screens and in the prototype | ICP + LMS | 1 | accepted | designer, dev, stakeholder | [050](050-dark-mode-out-of-scope-phase-1.md) |
 | 051 | Topic types with files of ours show their primary tab and Downloads, as the video does | ICP | 1 | accepted | designer, dev | [051](051-topic-tabs-primary-and-downloads.md) |
+| 052 | ORA reading material lives in a separate unit; the ORA screen does not include reading-instructions blocks | ICP | 1 | accepted | designer, dev, stakeholder | [052](052-ora-reading-material-separate-unit.md) |
+| 053 | ORA self-assessment is covered; Self only is drawn with Staff only and Peer + Staff | ICP | 1 | accepted | designer, dev, stakeholder | [053](053-ora-self-assessment-covered.md) |
+| 054 | SkillUp resets ORA assessments and has never cancelled them; cancelled screens are not in use | ICP | 1 | accepted | designer, dev, stakeholder | [054](054-ora-reset-not-cancelled.md) |
 
 ## Filter by track
 
-- **ICP** (immersive & content types): 001, 002, 004, 006, 008, 009, 011, 019, 020, 021, 022, 023, 037, 038, 042, 044, 045, 046, 047, 049
+- **ICP** (immersive & content types): 001, 002, 004, 006, 008, 009, 011, 019, 020, 021, 022, 023, 037, 038, 042, 044, 045, 046, 047, 049, 052, 053, 054
 - **LMS** (platform pages): 005, 007, 010, 025 *(more to come as the Platform Pages track develops)*, 029, 034, 035, 036, 039, 040, 041, 043, 048
 - **Foundations** (design system): 003, 012, 013, 014, 015, 016, 017, 018, 024, 026, 027, 028, 032, 033
 
 ## Filter by audience
 
-- **Stakeholder** (what / why / status): 001, 005, 007, 008, 010, 020
+- **Stakeholder** (what / why / status): 001, 005, 007, 008, 010, 020, 052, 053, 054
 - **Designer** (Figma node + tokens): 001–014, 016–022
 - **Dev** (spec + BR + edX): all except pure-stakeholder framing — see especially 001, 014, 015, 018, 019, 022, 023
 

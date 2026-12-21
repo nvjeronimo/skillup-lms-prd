@@ -64,3 +64,9 @@ The ORA covers what SkillUp runs, with no extra development:
   - peer `must_grade` / `must_be_graded_by`;
   - the staff step.
 - **Completion:** openedx/completion `handlers.scorable_block_completion`.
+
+**Amended by** — [052](052-ora-reading-material-separate-unit.md) (21 Dec 2026): reading material with ORA instructions lives in a separate unit; the ORA screen does not include those blocks.
+
+**Amended by** — [053](053-ora-self-assessment-covered.md) (21 Dec 2026): Self only is covered, with Staff only and Peer + Staff. Peer only, Self → Peer and Self → Staff stay unused.
+
+**Amended by** — [054](054-ora-reset-not-cancelled.md) (21 Dec 2026): SkillUp resets assessments and has never cancelled them. Cancelled screens are not in use. A Reset notice is a proposal, not for dev yet.
