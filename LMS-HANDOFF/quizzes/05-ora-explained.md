@@ -69,7 +69,7 @@ That means each step needs its own screen *and* its own set of states, plus the 
 | State | What it needs |
 |---|---|
 | Not started | Prompt, rubric preview, deadline, expectations ("you will also review N peers") |
-| In progress | Rich-text editor and/or upload zone, autosave indicator, draft-vs-submitted distinction (loud) |
+| In progress | Rich-text editor and/or upload zone, one autosave status after the last prompt, with no "Save draft" button ([decision 058](../../00-decisions/058-ora-autosave-no-save-button.md)), draft-vs-submitted distinction (loud) |
 | File upload | Drop zone, uploaded file list, **description required per file**, type/size limits, remove file |
 | Pre-submit | Confirmation — "after you submit you cannot edit" |
 | Submitted | Read-only view of what was sent |
@@ -99,7 +99,8 @@ Own response displayed alongside the same rubric form. Covered in the ORA design
 | State | What it needs |
 |---|---|
 | Waiting for peers | "Waiting for peer assessment", ideally progress ("2 of 3 peers have reviewed your work") |
-| Waiting for staff | "Your submission is with the course team" |
+| Waiting for staff | "Your submission is with the course team". It is a badge in "Your grade", not a row of its own ([decision 057](../../00-decisions/057-ora-staff-grade-inside-your-grade.md)) |
+| Grade held (Peer + Staff) | Staff have graded, but the learner still has peer reviews to do: the grade shows once they are done |
 
 #### Step 6 — Your Grade
 | State | What it needs |

@@ -68,6 +68,10 @@ Each record carries frontmatter (`id`, `title`, `date`, `status`, `audience`, `t
 | 052 | ORA reading material lives in a separate unit; the ORA screen does not include reading-instructions blocks | ICP | 1 | accepted | designer, dev, stakeholder | [052](052-ora-reading-material-separate-unit.md) |
 | 053 | ORA self-assessment is covered; Self only is drawn with Staff only and Peer + Staff | ICP | 1 | accepted | designer, dev, stakeholder | [053](053-ora-self-assessment-covered.md) |
 | 054 | SkillUp resets ORA assessments and has never cancelled them; cancelled screens are not in use | ICP | 1 | accepted | designer, dev, stakeholder | [054](054-ora-reset-not-cancelled.md) |
+| 055 | Like / Dislike are outside the Open edX scope; they do not show on any screen for build | ICP | 1 | accepted | designer, dev | [055](055-like-dislike-beyond-open-edx.md) |
+| 056 | The course sidebar has no "Up next" label | ICP | 1 | accepted | designer, dev | [056](056-sidebar-no-up-next-label.md) |
+| 057 | The ORA has no "Staff grade" row; the staff grade shows in "Your grade", after the learner's own steps | ICP | 1 | accepted | designer, dev, stakeholder | [057](057-ora-staff-grade-inside-your-grade.md) |
+| 058 | An ORA response saves on its own, with one status and no "Save draft" button | ICP | 1 | accepted | designer, dev | [058](058-ora-autosave-no-save-button.md) |
 
 ## Filter by track
 

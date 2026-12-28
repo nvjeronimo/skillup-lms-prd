@@ -20,6 +20,26 @@ Since v3.3 (24 Jul 2026) the entries are dated; v3.4 marks the entries of 4 to 1
 
 Version bump for the entries of 4 to 16 Nov 2026 below, which were missing from this changelog until 16 Nov. A documentation release: the DS itself has had no v3.x release since v3.3; its components are versioned one by one since 8 Oct 2026 (`03-design-system/component-versions.md`).
 
+## 2026-12-28 · Decisions 055–058: Like / Dislike, sidebar label, staff grade inside Your grade, ORA autosave
+
+[Decision 055](../00-decisions/055-like-dislike-beyond-open-edx.md) (21 Dec). Like / Dislike do not show on any screen for build; they are part of Beyond Open edX, like Report an issue.
+
+[Decision 056](../00-decisions/056-sidebar-no-up-next-label.md) (23 Dec). The course sidebar has no "Up next" label; the My Learning cards keep theirs.
+
+[Decision 057](../00-decisions/057-ora-staff-grade-inside-your-grade.md) (28 Dec). The ORA has no "Staff grade" row: its status is a badge in "Your grade". In Peer + Staff, the staff grade waits for the learner's peer reviews.
+
+[Decision 058](../00-decisions/058-ora-autosave-no-save-button.md) (28 Dec). An ORA response saves on its own, as in Open edX: one status after the last prompt, no "Save draft" button.
+
+**Prototype, merged 21 to 28 Dec 2026** (PRs 566–598), besides the decisions above:
+
+- **ORA:** an instructions unit before every ORA ([566](https://github.com/nvjeronimo/skillup-lms-prototype/pull/566), [567](https://github.com/nvjeronimo/skillup-lms-prototype/pull/567)); one accordion container with the state on its left edge ([580](https://github.com/nvjeronimo/skillup-lms-prototype/pull/580), [581](https://github.com/nvjeronimo/skillup-lms-prototype/pull/581)); peer reviews as "X of N completed" ([579](https://github.com/nvjeronimo/skillup-lms-prototype/pull/579)); the grade panel as a ledger, with the score per criterion first and the total last ([588](https://github.com/nvjeronimo/skillup-lms-prototype/pull/588)–[590](https://github.com/nvjeronimo/skillup-lms-prototype/pull/590)).
+- **My Learning:** the table shows Completion instead of Effort, a dash for a course that is not started, and the start date as a badge ([574](https://github.com/nvjeronimo/skillup-lms-prototype/pull/574)–[578](https://github.com/nvjeronimo/skillup-lms-prototype/pull/578)); the view switch also works on a phone ([583](https://github.com/nvjeronimo/skillup-lms-prototype/pull/583), [584](https://github.com/nvjeronimo/skillup-lms-prototype/pull/584), [586](https://github.com/nvjeronimo/skillup-lms-prototype/pull/586)). The Figma cards still await approval.
+- **Player:** content centred on wide screens ([582](https://github.com/nvjeronimo/skillup-lms-prototype/pull/582)); transcript licence at the end of the list ([572](https://github.com/nvjeronimo/skillup-lms-prototype/pull/572)); 16 px above Download all ([571](https://github.com/nvjeronimo/skillup-lms-prototype/pull/571)); the collapsed sidebar no longer cuts the bookmark ([593](https://github.com/nvjeronimo/skillup-lms-prototype/pull/593)).
+
+Open: [599](https://github.com/nvjeronimo/skillup-lms-prototype/pull/599), the "Written response saved" title and the proposal to keep a failed save in view.
+
+Hub *Last updated* is 28 Dec 2026.
+
 ## 2026-12-21 · Decisions 052–054: ORA reading in a separate unit, self-assessment covered, reset not cancelled
 
 [Decision 052](../00-decisions/052-ora-reading-material-separate-unit.md). Kirti Mishra confirmed, after aligning with Mohammad Rashid and Simran, that ORA reading material lives in a separate unit and the ORA is a separate unit. Ready for Dev ORA screens do not include reading-instructions blocks. Previous screens with reading material are kept as Backup on the [ORA page](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9595-159380).
@@ -42,7 +62,7 @@ Hub *Last updated* is 21 Dec 2026.
 
 ## 2026-12-16 · ORA Ready for dev: Open edX's accordion view
 
-Nelson approved the ORA for build on 16 Dec 2026 ([decision 049](../00-decisions/049-ora-accordion-primary-stepper-option-b.md)). New ICP page *Phase 1 · ORA (Open Response Assessment) - Ready for Dev* ([Figma](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9595-159381)), after the Lab page: 21 screens tagged Ready for DEV, 7 states × desktop 1440, tablet 960 and mobile 375 (your response, assess peers, graded by staff, waiting for the grade in Staff only, not open, closed, cancelled), built in the canonical player shell from the accordion screens of section 08.
+Nelson approved the ORA for build on 16 Dec 2026 ([decision 049](../00-decisions/049-ora-accordion-primary-stepper-option-b.md)). New ICP page *Phase 1 · ORA (Open Response Assessment) - Ready for Dev* ([Figma](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9761-19875)), after the Lab page: 21 screens tagged Ready for DEV, 7 states × desktop 1440, tablet 960 and mobile 375 (your response, assess peers, graded by staff, waiting for the grade in Staff only, not open, closed, cancelled), built in the canonical player shell from the accordion screens of section 08.
 
 **Option B:** the horizontal stepper (section 08 copies) sits on the same page in a section marked *Option B · Not for dev*, outside the Ready frame and banner.
 

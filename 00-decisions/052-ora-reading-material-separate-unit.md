@@ -24,7 +24,7 @@ This also keeps [decision 023](023-scorm-ora-hard-limits.md): at most one ORA pe
 ICP (`Wz2TCYFVr0hD8tJNiLajLt`), ORA page [`9595:159380`](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9595-159380):
 
 - The previous ORA screens **with** reading material are kept as **Backup**.
-- The duplicated screens **without** reading material are **Ready for Dev** (Ready frame [`9595:159381`](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9595-159381)).
+- The duplicated screens **without** reading material are **Ready for Dev** (Ready frame [`9761:19875`](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9761-19875)).
 - The Ready screens start at the Topic Header, the topic tabs, the Status line and the accordion. They do not draw the instructions Text component.
 
 The SkillUp example card EX1 still shows PDM151EN Final Project **as learners see it today**, with the Text component above the ORA. That card records current content. It is not the Ready for Dev layout of the ORA unit.

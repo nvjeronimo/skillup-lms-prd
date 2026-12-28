@@ -19,7 +19,7 @@ Kirti Mishra requested this on 21 Dec 2026, cc Mohammad Rashid. Decision 049 had
 
 **Design**
 
-ICP ORA page [`9595:159380`](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9595-159380), Ready frame [`9595:159381`](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9595-159381). Self only screens, desktop, tablet and mobile:
+ICP ORA page [`9595:159380`](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9595-159380), Ready frame [`9761:19875`](https://www.figma.com/design/Wz2TCYFVr0hD8tJNiLajLt/LMS-ICP-Phase-1?node-id=9761-19875). Self only screens, desktop, tablet and mobile:
 
 | Card | State |
 |---|---|
